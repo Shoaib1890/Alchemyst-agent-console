@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+.next/
+**/.next/
+build/
+**/build/
+out/
+**/out/
+*.tsbuildinfo
+
+# System and logs
+.DS_Store
+Thumbs.db
+*.log
